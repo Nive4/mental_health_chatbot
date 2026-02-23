@@ -1,0 +1,71 @@
+﻿.\.venv\Scripts\python.
+exe : W0223 
+12:48:01.763612 23236 .
+venv\Lib\site-packages\
+torch\distributed\elast
+ic\multiprocessing\redi
+rects.py:29] NOTE: 
+Redirects are 
+currently not 
+supported in Windows 
+or MacOs.
+At line:1 char:1
++ .\.venv\Scripts\pytho
+n.exe app.py *>&1 | 
+Out-File -Encoding 
+utf8 out2 ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (W0223 12:48:0   
+ 1....ndows or MacO    
+s.:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Device set to use 
+cuda:0
+C:\Users\user\Desktop\m
+ental_health_chatbot\.v
+env\lib\site-packages\t
+ransformers\pipelines\t
+ext_classification.py:1
+11: UserWarning: 
+`return_all_scores` is 
+now deprecated,  if 
+want a similar 
+functionality use 
+`top_k=None` instead 
+of `return_all_scores=T
+rue` or `top_k=1` 
+instead of `return_all_
+scores=False`.
+  warnings.warn(
+
+Running on: cuda
+Chat model loaded
+Emotion classifier loaded
+
+Starting MindBloom Server...
+INFO:     Started 
+server process [23236]
+INFO:     Waiting for 
+application startup.
+INFO:     Application 
+startup complete.
+ERROR:    [Errno 
+10048] error while 
+attempting to bind on 
+address ('127.0.0.1', 
+8000): only one usage 
+of each socket address 
+(protocol/network 
+address/port) is 
+normally permitted
+INFO:     Waiting for 
+application shutdown.
+INFO:     Application 
+shutdown complete.
